@@ -1,0 +1,5 @@
+{
+  "name": "Nihongo Daily Quest",
+  "description": "A personalized daily Japanese learning application powered by Gemini. Users can set their JLPT level and daily goals to receive AI-generated vocabulary and grammar lessons, reinforced by interactive spelling and quiz games.",
+  "requestFramePermissions": []
+}
